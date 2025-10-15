@@ -1,0 +1,15 @@
+
+
+<x-layout>
+
+    <header class="container-fluid p-5 bg-secondary-subtle text-center">
+        <div class="row justify-content-center">
+            <div class="col-12">
+                <h1 class="display-1">The Aulab Post!</h1>
+            </div>
+        </div>
+    </header>
+
+    {{-- Qui andremo ad inserire gli articoli recenti nel prossimo step --}}
+
+</x-layout>
